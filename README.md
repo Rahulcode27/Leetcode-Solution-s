@@ -11,4 +11,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/Rahulcode27/Leetcode-Solution-s/tree/master/0203-remove-linked-list-elements) |
+## Array
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Rahulcode27/Leetcode-Solution-s/tree/master/2256-minimum-average-difference) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Rahulcode27/Leetcode-Solution-s/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
